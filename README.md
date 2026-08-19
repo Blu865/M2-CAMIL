@@ -1,7 +1,7 @@
 # M²-CAMIL
 
 This repository is the official implementation of the paper: 
-**"Weakly supervised multimodal contextual learning for precise grading and marker
-prediction in gastrointestinal neuroendocrine tumors"**.
+**"A multimodal pathology artificial intelligence framework for grading
+and biomarker prediction in gastrointestinal neuroendocrine neoplasms"**.
 
-> **📢 Status: Coming Soon!** > The code and data will be released here soon.
+> **📢 Status: Coming Soon!** > The code will be released here soon.
